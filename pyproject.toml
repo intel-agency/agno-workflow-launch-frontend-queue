@@ -1,0 +1,10 @@
+[project]
+name = "agno-workflow-launch-frontend-queue"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "agno[infra]>=2.3.21",
+    "agno-docker>=0.0.1",
+]
